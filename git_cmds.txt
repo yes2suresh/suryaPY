@@ -1,0 +1,15 @@
+copy r create a phython file in git folder
+
+cd filename
+
+git init
+git status
+git add filename
+git status
+
+git config --global user.name
+
+git remote add origin https://github.com/yes2suresh/suryaPY.git
+
+git push -u origin main
+
